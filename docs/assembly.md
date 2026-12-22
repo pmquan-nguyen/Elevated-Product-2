@@ -1,6 +1,6 @@
 # Hướng dẫn lắp linh kiện từng bước
 
-> **Tài liệu này mô tả bản cũ (P1–P5, dán keo).** Bản mới có 2 chi tiết, treo mép bể: xem [`hardware/print-v2/`](../hardware/print-v2/README.md). P1, P2 của hai bản là chi tiết khác nhau, đừng in lẫn.
+> **Tài liệu này mô tả bản cũ (P1–P5, dán keo).** Bản mới có 3 chi tiết, treo mép bể: xem [`hardware/print-v2/`](../hardware/print-v2/README.md). P1, P2, P3 của hai bản là chi tiết khác nhau, đừng in lẫn.
 
 Tài liệu này hướng dẫn lắp mọi linh kiện vào hộp in 3D cỡ iPhone 17 (149,6 × 71,5 × 27,6 mm), nối dây, kiểm tra trước khi cấp điện và dán lên bể.
 Làm theo đúng thứ tự; mỗi bước có ô để đánh dấu.

@@ -1,6 +1,6 @@
 # Bản vẽ 3D (OpenSCAD) — Elevated Smart Aquarium
 
-> **Tài liệu này mô tả bản cũ (P1–P5, dán keo).** Bản mới có 2 chi tiết, treo mép bể: xem [`hardware/print-v2/`](../print-v2/README.md). P1, P2 của hai bản là chi tiết khác nhau, đừng in lẫn.
+> **Tài liệu này mô tả bản cũ (P1–P5, dán keo).** Bản mới có 3 chi tiết, treo mép bể: xem [`hardware/print-v2/`](../print-v2/README.md). P1, P2, P3 của hai bản là chi tiết khác nhau, đừng in lẫn.
 
 Tất cả chi tiết in đều có tham số. Kích thước dùng chung nằm trong [`common.scad`](common.scad),
 bố trí linh kiện trong hộp nằm trong [`box_layout.scad`](box_layout.scad).
